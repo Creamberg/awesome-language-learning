@@ -12,3 +12,22 @@ A short list of free materials for studying Hungarian. Where a free resource req
 - [SziaMed — everyday and medical Hungarian](https://sziamed.com/try?utm_source=directory&utm_medium=referral&utm_campaign=hu_resources): Free guest lessons, listening, vocabulary and recall practice for everyday Hungarian and patient conversations. Guest use needs no account; guest progress is not saved. **Disclosure:** one maintainer contributing to this list operates SziaMed. SziaMed describes its patient cases as fictional and its voices as synthetic; its public site says independent Hungarian-language, pronunciation, level and medical review are pending.
 
 For a short activity, listen to the sample phrases, cover the model answers and recall how you would ask someone to repeat themselves or speak more slowly. [Clarification practice](https://sziamed.com/blog/ask-for-clarification-in-hungarian?utm_source=directory&utm_medium=referral&utm_campaign=hu_resources)
+
+## Medical Hungarian recall exercise
+
+Imagine a patient has already told you where it hurts. Say these three follow-up questions in Hungarian, then open the model answers.
+
+1. Did the pain start suddenly or gradually?
+2. What is the pain like?
+3. Does the pain spread anywhere?
+
+<details>
+<summary>Show the Hungarian questions</summary>
+
+1. Hirtelen vagy fokozatosan kezdődött a fájdalom?
+2. Milyen jellegű a fájdalom?
+3. Sugárzik valahová a fájdalom?
+
+</details>
+
+To continue with sample patient replies, open [Describe the pain](https://sziamed.com/try?returnTo=%2Flearn%2Flesson_pain_history&utm_source=directory&utm_medium=referral&utm_campaign=hu_resources) and choose **Continue as guest**. The lesson is free and uses fictional examples for language practice.
