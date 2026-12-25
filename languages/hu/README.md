@@ -48,3 +48,20 @@ Imagine a patient has already told you where it hurts. Say these three follow-up
 </details>
 
 To continue with sample patient replies, open [Describe the pain](https://sziamed.com/try?returnTo=%2Flearn%2Flesson_pain_history&utm_source=directory&utm_medium=referral&utm_campaign=hu_resources) and choose **Continue as guest**. The lesson is free and uses fictional examples for language practice.
+
+## A2 Hungarian video-call recall exercise
+
+Imagine you’re on a call with a friend. Say each line in Hungarian before revealing the answers.
+
+1. I can hear you, but I can’t see you.
+2. Is your camera switched on?
+
+<details>
+<summary>Show the Hungarian lines</summary>
+
+1. Hallak, de nem látlak.
+2. Be van kapcsolva a kamerád?
+
+</details>
+
+Hear both lines in the [Hungarian video-call phrases guide](https://sziamed.com/blog/hungarian-video-call-phrases). For the full dialogue and practice, choose **Open lesson** in [I’m calling you](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa2%2Fa2-i-call-you&utm_source=directory). The lesson is free and needs no account.
