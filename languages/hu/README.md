@@ -9,4 +9,6 @@ A short list of free materials for studying Hungarian. Where a free resource req
 
 ## Interactive lessons and recall practice
 
-- [SziaMed — everyday and medical Hungarian](https://sziamed.com/try?utm_source=github&utm_medium=referral&utm_campaign=hu_resources): Free guest lessons, listening, vocabulary and recall practice for everyday Hungarian and patient conversations. Guest use needs no account; guest progress is not saved. **Disclosure:** one maintainer contributing to this list operates SziaMed. SziaMed describes its patient cases as fictional and its voices as synthetic; its public site says independent Hungarian-language, pronunciation, level and medical review are pending.
+- [SziaMed — everyday and medical Hungarian](https://sziamed.com/try?utm_source=directory&utm_medium=referral&utm_campaign=hu_resources): Free guest lessons, listening, vocabulary and recall practice for everyday Hungarian and patient conversations. Guest use needs no account; guest progress is not saved. **Disclosure:** one maintainer contributing to this list operates SziaMed. SziaMed describes its patient cases as fictional and its voices as synthetic; its public site says independent Hungarian-language, pronunciation, level and medical review are pending.
+
+For a short activity, listen to the sample phrases, cover the model answers and recall how you would ask someone to repeat themselves or speak more slowly. [Clarification practice](https://sziamed.com/blog/ask-for-clarification-in-hungarian?utm_source=directory&utm_medium=referral&utm_campaign=hu_resources)
