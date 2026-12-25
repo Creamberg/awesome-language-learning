@@ -13,6 +13,23 @@ A short list of free materials for studying Hungarian. Where a free resource req
 
 For a short activity, listen to the sample phrases, cover the model answers and recall how you would ask someone to repeat themselves or speak more slowly. [Clarification practice](https://sziamed.com/blog/ask-for-clarification-in-hungarian?utm_source=directory&utm_medium=referral&utm_campaign=hu_resources)
 
+## Hungarian greetings recall exercise
+
+Say a greeting for each situation before opening the answers.
+
+1. You’re greeting one friend informally.
+2. You’re greeting an adult you don’t know during the day.
+
+<details>
+<summary>Show the Hungarian greetings</summary>
+
+1. **Szia!**
+2. **Jó napot kívánok!**
+
+</details>
+
+Read the [greetings and introductions guide](https://sziamed.com/blog/hungarian-greetings-and-introductions) for examples. To practise choosing and saying a greeting, open [Hello, and your first introduction](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa1%2Fa1-first-words&utm_source=directory) and choose **Continue as guest**. The lesson is free.
+
 ## Medical Hungarian recall exercise
 
 Imagine a patient has already told you where it hurts. Say these three follow-up questions in Hungarian, then open the model answers.
