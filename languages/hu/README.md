@@ -28,7 +28,7 @@ Say a greeting for each situation before opening the answers.
 
 </details>
 
-Read the [greetings and introductions guide](https://sziamed.com/blog/hungarian-greetings-and-introductions) for examples. To practise choosing and saying a greeting, open [Hello, and your first introduction](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa1%2Fa1-first-words&utm_source=directory) and choose **Continue as guest**. The lesson is free.
+Read the [greetings and introductions guide](https://sziamed.com/blog/hungarian-greetings-and-introductions) for examples. To practise choosing and saying a greeting, open [Hello, and your first introduction](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa1%2Fa1-first-words&utm_source=directory) and choose **Open lesson**. The lesson is free.
 
 ## Medical Hungarian recall exercise
 
