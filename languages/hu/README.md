@@ -68,3 +68,22 @@ Imagine you’re on a call with a friend. Say each line in Hungarian before reve
 </details>
 
 Hear both lines in the [Hungarian video-call phrases guide](https://sziamed.com/blog/hungarian-video-call-phrases). For the full dialogue and practice, choose **Open lesson** in [I’m calling you](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa2%2Fa2-i-call-you&utm_source=directory). The lesson is free and needs no account.
+
+## Hungarian train travel recall exercise
+
+You’re at a Hungarian ticket counter. Say each line before revealing the answers.
+
+1. Do I have to change trains?
+2. How long is the journey?
+3. One way only.
+
+<details>
+<summary>Show the Hungarian lines</summary>
+
+1. Kell átszállni?
+2. Mennyi a menetidő?
+3. Csak oda.
+
+</details>
+
+To hear the questions in context, open [Travelling and solving a ticket problem](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa2%2Fa2-travel-and-tickets&utm_source=directory&utm_medium=referral&utm_campaign=hu_train_recall_dec26). Choose **Open lesson**, then **Listening or transcript**. Choose **Read instead** if you prefer the script. In **From memory**, try “one way only” again. The lesson is free and needs no account.
