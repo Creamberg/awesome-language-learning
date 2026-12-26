@@ -18,20 +18,22 @@ Listen to the phrases in the [clarification guide](https://sziamed.com/blog/ask-
 
 ## Hungarian greetings recall exercise
 
-Say a greeting for each situation before opening the answers.
+Say each line before opening the answers.
 
-1. You’re greeting one friend informally.
-2. You’re greeting an adult you don’t know during the day.
+1. Greet one friend informally.
+2. Greet an adult you don’t know during the day.
+3. Introduce yourself as Dóra.
 
 <details>
-<summary>Show the Hungarian greetings</summary>
+<summary>Show the Hungarian answers</summary>
 
 1. **Szia!**
 2. **Jó napot kívánok!**
+3. **Dóra vagyok.** You can also say **Én Dóra vagyok.**
 
 </details>
 
-Read the [greetings and introductions guide](https://sziamed.com/blog/hungarian-greetings-and-introductions) for examples. To practise choosing and saying a greeting, open [Hello, and your first introduction](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa1%2Fa1-first-words&utm_source=directory) and choose **Open lesson**. The lesson is free.
+Read the [greetings and introductions guide](https://sziamed.com/blog/hungarian-greetings-and-introductions) for examples. To practise “I am Dóra.” in a full recall round, open [Hello, and your first introduction](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa1%2Fa1-first-words%23part-5&utm_source=directory) and choose **Open lesson**. This opens **From memory** in the free lesson as a guest.
 
 ## Medical Hungarian recall exercise
 
