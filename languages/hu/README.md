@@ -90,6 +90,25 @@ You’re at a Hungarian ticket counter. Say each line before revealing the answe
 
 To check the transfer question and “one way only,” open [Travelling and solving a ticket problem](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa2%2Fa2-travel-and-tickets%23part-5&utm_source=directory&utm_medium=referral&utm_campaign=hu_train_recall_dec26). Choose **Open lesson** to go straight to **From memory**. For the conversation, choose **Listening or transcript**, then **Read instead** if you prefer the script. The lesson is free and needs no account.
 
+## A1 Hungarian museum signs and permission
+
+One museum requires a ticket even when admission is free. Another gallery has a sign saying no ticket is needed. Try saying these lines before you reveal the Hungarian.
+
+1. Do you need a ticket?
+2. No ticket is needed.
+3. Is drawing allowed here?
+
+<details>
+<summary>Show the Hungarian lines</summary>
+
+1. **Kell jegy?**
+2. **Nem kell jegy.**
+3. **Szabad itt rajzolni?**
+
+</details>
+
+**Ingyenes** means free of charge. **Nem kell jegy** means there is no ticket requirement. In [What does this sign mean?](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa1%2Fa1-signs-and-permission%23part-5&utm_source=directory&utm_medium=referral&utm_campaign=hu_museum_permissions_dec27), choose **Open lesson** to practise the second and third lines in **From memory**. The lesson is free and needs no account.
+
 ## B1 Hungarian listening and recall exercise
 
 [Listen to the short story about a meeting place](https://sziamed.com/blog/hungarian-listening-practice-b1-story). Listen once before opening the transcript, then answer these three questions from memory.
