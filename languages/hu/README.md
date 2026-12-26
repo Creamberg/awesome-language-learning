@@ -14,7 +14,7 @@ A short list of free materials for studying Hungarian. Where a free resource req
 - [A1 greetings and introductions](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa1%2Fa1-first-words&utm_source=directory). Choose **Open lesson** to start free guest practice.
 - [Medical Hungarian questions about pain](https://sziamed.com/try?returnTo=%2Flearn%2Flesson_pain_history&utm_source=directory&utm_medium=referral&utm_campaign=hu_resources). Choose **Continue as guest** to start free guest practice.
 
-Listen to the phrases in the [clarification guide](https://sziamed.com/blog/ask-for-clarification-in-hungarian), then say how you would ask someone to repeat themselves or speak more slowly. For more practice with Hungarian sounds and asking for repetition, choose **Open lesson** in [Small sound, different word](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa1%2Fa1-short-and-long-consonants&utm_source=directory).
+Listen to the phrases in the [clarification guide](https://sziamed.com/blog/ask-for-clarification-in-hungarian), then say how you would ask someone to repeat themselves or speak more slowly. To recall “Once more, please.” in Hungarian, open [Hello, and your first introduction](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa1%2Fa1-first-words&utm_source=directory). Choose **Open lesson**, then **From memory**.
 
 ## Hungarian greetings recall exercise
 
