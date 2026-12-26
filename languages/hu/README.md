@@ -87,3 +87,22 @@ You’re at a Hungarian ticket counter. Say each line before revealing the answe
 </details>
 
 To check the transfer question and “one way only,” open [Travelling and solving a ticket problem](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa2%2Fa2-travel-and-tickets%23part-5&utm_source=directory&utm_medium=referral&utm_campaign=hu_train_recall_dec26). Choose **Open lesson** to go straight to **From memory**. For the conversation, choose **Listening or transcript**, then **Read instead** if you prefer the script. The lesson is free and needs no account.
+
+## B1 Hungarian listening and recall exercise
+
+[Listen to the short story about a meeting place](https://sziamed.com/blog/hungarian-listening-practice-b1-story). Listen once before opening the transcript, then answer these three questions from memory.
+
+1. Where was the meeting, in front of the museum or in front of the library?
+2. Did the speaker miss the walk?
+3. How do you say “It turned out that…”?
+
+<details>
+<summary>Show the answers</summary>
+
+1. In front of the library. **A könyvtár előtt.**
+2. No. **A sétáról még nem maradtam le.**
+3. **Kiderült, hogy…**
+
+</details>
+
+Choose **Open lesson** in [Tell a story that someone can follow](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fb1%2Fb1-telling-an-experience%23part-5&utm_source=directory&utm_medium=referral&utm_campaign=b1_meeting_dec26). It opens **From memory**, where you can try the third answer. The story is fictional and uses a synthetic voice. The lesson is free and needs no account.
