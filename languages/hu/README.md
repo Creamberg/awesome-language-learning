@@ -86,4 +86,4 @@ You’re at a Hungarian ticket counter. Say each line before revealing the answe
 
 </details>
 
-To hear the questions in context, open [Travelling and solving a ticket problem](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa2%2Fa2-travel-and-tickets&utm_source=directory&utm_medium=referral&utm_campaign=hu_train_recall_dec26). Choose **Open lesson**, then **Listening or transcript**. Choose **Read instead** if you prefer the script. In **From memory**, try “one way only” again. The lesson is free and needs no account.
+To check the transfer question and “one way only,” open [Travelling and solving a ticket problem](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa2%2Fa2-travel-and-tickets%23part-5&utm_source=directory&utm_medium=referral&utm_campaign=hu_train_recall_dec26). Choose **Open lesson** to go straight to **From memory**. For the conversation, choose **Listening or transcript**, then **Read instead** if you prefer the script. The lesson is free and needs no account.
