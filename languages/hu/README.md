@@ -14,7 +14,7 @@ A short list of free materials for studying Hungarian. Where a free resource req
 - [A1 greetings and introductions](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa1%2Fa1-first-words&utm_source=directory). Choose **Open lesson** to start free guest practice.
 - [Medical Hungarian questions about pain](https://sziamed.com/try?returnTo=%2Flearn%2Flesson_pain_history&utm_source=directory&utm_medium=referral&utm_campaign=hu_resources). Choose **Continue as guest** to start free guest practice.
 
-Listen to the phrases in the [clarification guide](https://sziamed.com/blog/ask-for-clarification-in-hungarian), then say how you would ask someone to repeat themselves or speak more slowly. To recall “Once more, please.” in Hungarian, open [Hello, and your first introduction](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa1%2Fa1-first-words%23part-5&utm_source=directory). Choose **Open lesson**. Write your request in box 2 of **From memory**, then choose **Compare**.
+Listen to the phrases in the [clarification guide](https://sziamed.com/blog/ask-for-clarification-in-hungarian), then say how you would ask someone to repeat themselves or speak more slowly. To recall “Once more, please.” in Hungarian, open [Hello, and your first introduction](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa1%2Fa1-first-words%23part-5&utm_source=directory). Choose **Open lesson**. Start with box 2 of **From memory**. Write an answer in each of the three boxes and choose **Compare** for each one. Select **I’ve practiced this part** to finish.
 
 ## Hungarian greetings recall exercise
 
@@ -33,7 +33,7 @@ Say each line before opening the answers.
 
 </details>
 
-Read the [greetings and introductions guide](https://sziamed.com/blog/hungarian-greetings-and-introductions) for examples. To practise “I am Dóra.” in a full recall round, open [Hello, and your first introduction](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa1%2Fa1-first-words%23part-5&utm_source=directory) and choose **Open lesson**. This opens **From memory** in the free lesson as a guest.
+Read the [greetings and introductions guide](https://sziamed.com/blog/hungarian-greetings-and-introductions) for examples. To practise “I am Dóra.” in a full recall round, open [Hello, and your first introduction](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa1%2Fa1-first-words%23part-5&utm_source=directory) and choose **Open lesson**. In **From memory**, introduce yourself as Dóra in box 3. Answer the other two prompts, choose **Compare** for each answer, then select **I’ve practiced this part**.
 
 ## Medical Hungarian recall exercise
 
@@ -78,6 +78,19 @@ The patient has a photo of the box on their phone. **Nincs nálam** means “I d
 
 Close the answer and say the question again. Open [eight medicine history questions](https://sziamed.com/try?returnTo=%2Fpractice%2Fphrases%2Flesson_medicine_details%23practice-session&utm_source=directory) and choose **Continue as guest**. Pick the matching question, check each answer and revisit any you missed. Choose **See your result** at the end. Practice is free and guest progress is not saved.
 
+### What can you tell the next colleague?
+
+[Listen to the fictional clinical note](https://sziamed.com/blog/medical-hungarian-residency-exam-practice-plan#section-2-try-one-transition-from-listening-to-a-handover) with the transcript closed. Your colleague writes “The patient never takes medication.” Which word in the recording changes that claim? Say the last sentence from memory.
+
+<details>
+<summary>Check the word and the handover</summary>
+
+**Rendszeresen nem szed gyógyszert.** The patient says they don’t take medication **regularly**. We don’t know whether they take any occasionally. **Rendszeresen** means “regularly” and **soha** means “never.”
+
+</details>
+
+Now say “I’ll briefly summarise what has happened so far” in Hungarian. Open [eight handover questions](https://sziamed.com/try?returnTo=%2Fpractice%2Fphrases%2Flesson_colleague_handover%23practice-session&utm_source=directory) and choose **Continue as guest**. Find your opening line in the first question, then check each answer and revisit any you missed.
+
 ## A2 Hungarian video-call recall exercise
 
 Imagine you’re on a call with a friend. Say each line in Hungarian before revealing the answers.
@@ -93,7 +106,7 @@ Imagine you’re on a call with a friend. Say each line in Hungarian before reve
 
 </details>
 
-Hear both lines in the [Hungarian video-call phrases guide](https://sziamed.com/blog/hungarian-video-call-phrases). Now write just “I can hear you” to one friend, using **hall**. Choose **Open lesson** in [I’m calling you](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa2%2Fa2-i-call-you%23part-5&utm_source=directory). Try box 1 in **From memory**, then choose **Compare**. For the full dialogue, choose **Listening or transcript**. The lesson is free and needs no account.
+Hear both lines in the [Hungarian video-call phrases guide](https://sziamed.com/blog/hungarian-video-call-phrases). Choose **Open lesson** in [I’m calling you](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa2%2Fa2-i-call-you%23part-5&utm_source=directory). In box 1 of **From memory**, write just “I can hear you” to one friend using **hall**. Try the other three prompts too. Choose **Compare** for each of the four answers, then **I’ve practiced this part**. For the dialogue, choose **Listening or transcript**.
 
 ## Hungarian train travel recall exercise
 
@@ -112,7 +125,7 @@ You’re at a Hungarian ticket counter. Say each line before revealing the answe
 
 </details>
 
-To check the transfer question and “one way only,” open [Travelling and solving a ticket problem](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa2%2Fa2-travel-and-tickets%23part-5&utm_source=directory&utm_medium=referral&utm_campaign=hu_train_recall_dec26). Choose **Open lesson** to go straight to **From memory**. For the conversation, choose **Listening or transcript**, then **Read instead** if you prefer the script. The lesson is free and needs no account.
+Open [Travelling and solving a ticket problem](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa2%2Fa2-travel-and-tickets%23part-5&utm_source=directory&utm_medium=referral&utm_campaign=hu_train_recall_dec26). Choose **Open lesson** to go to **From memory**. Box 1 asks for “by bus.” Use boxes 2 and 3 for the transfer question and “one way only.” Choose **Compare** for all three answers, then **I’ve practiced this part**. For a script, choose **Listening or transcript**, then **Read instead**.
 
 ## A1 Hungarian museum signs and permission
 
@@ -131,7 +144,7 @@ One museum requires a ticket even when admission is free. Another gallery has a 
 
 </details>
 
-**Ingyenes** means free of charge. **Nem kell jegy** means there is no ticket requirement. In [What does this sign mean?](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa1%2Fa1-signs-and-permission%23part-5&utm_source=directory&utm_medium=referral&utm_campaign=hu_museum_permissions_dec27), choose **Open lesson** to practise the second and third lines in **From memory**. The lesson is free and needs no account.
+**Ingyenes** means free of charge. **Nem kell jegy** means there is no ticket requirement. In [What does this sign mean?](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa1%2Fa1-signs-and-permission%23part-5&utm_source=directory&utm_medium=referral&utm_campaign=hu_museum_permissions_dec27), choose **Open lesson** to practise the second and third lines in boxes 1 and 2 of **From memory**. Add the photography rule in box 3. Choose **Compare** for each answer, then **I’ve practiced this part**.
 
 ## B1 Hungarian listening and recall exercise
 
@@ -150,7 +163,7 @@ One museum requires a ticket even when admission is free. Another gallery has a 
 
 </details>
 
-Choose **Open lesson** in [Tell a story that someone can follow](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fb1%2Fb1-telling-an-experience%23part-5&utm_source=directory&utm_medium=referral&utm_campaign=b1_meeting_dec26). It opens **From memory**, where you can try the third answer. The story is fictional and uses a synthetic voice. The lesson is free and needs no account.
+Choose **Open lesson** in [Tell a story that someone can follow](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fb1%2Fb1-telling-an-experience%23part-5&utm_source=directory&utm_medium=referral&utm_campaign=b1_meeting_dec26). Write your third answer in box 1 of **From memory**, then try the two remaining prompts. Choose **Compare** for each answer, then **I’ve practiced this part**. The story is fictional and uses a synthetic voice.
 
 ## Would you tear up your festival ticket? A B2 Hungarian exercise
 
@@ -185,4 +198,4 @@ Close both panels and say these three things in Hungarian.
 
 </details>
 
-Close the answers and open [Read beyond the headline](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fb2%2Fb2-media-and-framing%23part-5&utm_source=directory&utm_medium=referral&utm_campaign=b2_festival_jan01). Choose **Open lesson**. In **From memory**, type each answer and choose **Compare**. The first box asks for the source phrase alone. This fictional exercise uses SziaMed’s free guest lesson. No signup is needed and guest progress is not saved.
+Close the answers and open [Read beyond the headline](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fb2%2Fb2-media-and-framing%23part-5&utm_source=directory&utm_medium=referral&utm_campaign=b2_festival_jan01). Choose **Open lesson**. In **From memory**, write just the source phrase in box 1. Complete boxes 2 and 3, choose **Compare** for each of the three answers, then select **I’ve practiced this part**. Guest progress lasts only for this visit.
