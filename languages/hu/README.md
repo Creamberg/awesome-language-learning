@@ -14,7 +14,7 @@ A short list of free materials for studying Hungarian. Where a free resource req
 - [A1 greetings and introductions](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa1%2Fa1-first-words&utm_source=directory). Choose **Open lesson** to start free guest practice.
 - [Medical Hungarian questions about pain](https://sziamed.com/try?returnTo=%2Flearn%2Flesson_pain_history&utm_source=directory&utm_medium=referral&utm_campaign=hu_resources). Choose **Continue as guest** to start free guest practice.
 
-Listen to the phrases in the [clarification guide](https://sziamed.com/blog/ask-for-clarification-in-hungarian), then say how you would ask someone to repeat themselves or speak more slowly. To recall “Once more, please.” in Hungarian, open [Hello, and your first introduction](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa1%2Fa1-first-words&utm_source=directory). Choose **Open lesson**, then **From memory**.
+Listen to the phrases in the [clarification guide](https://sziamed.com/blog/ask-for-clarification-in-hungarian), then say how you would ask someone to repeat themselves or speak more slowly. To recall “Once more, please.” in Hungarian, open [Hello, and your first introduction](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa1%2Fa1-first-words%23part-5&utm_source=directory). Choose **Open lesson**. Write your request in box 2 of **From memory**, then choose **Compare**.
 
 ## Hungarian greetings recall exercise
 
@@ -54,6 +54,30 @@ Imagine a patient has already told you where it hurts. Say these three follow-up
 
 To continue with sample patient replies, open [Describe the pain](https://sziamed.com/try?returnTo=%2Flearn%2Flesson_pain_history&utm_source=directory&utm_medium=referral&utm_campaign=hu_resources) and choose **Continue as guest**. The lesson is free and uses fictional examples for language practice.
 
+### A medicine box or a photo?
+
+Read this fictional patient reply once. What doesn’t the patient have with them? What do they have instead, and where is it?
+
+<details>
+<summary>Read the reply, then close it</summary>
+
+A doboz nincs nálam, de a telefonomon van róla fénykép.
+
+</details>
+
+Now ask in Hungarian, “Can you show me your medicine’s box or your medicine list?”
+
+<details>
+<summary>Check the reply and your question</summary>
+
+The patient has a photo of the box on their phone. **Nincs nálam** means “I don’t have it with me.” Here **róla** means “of it,” referring to the box. The patient doesn’t say whether they have a list.
+
+**Meg tudja mutatni a gyógyszere dobozát vagy a gyógyszerlistáját?**
+
+</details>
+
+Close the answer and say the question again. Open [eight medicine history questions](https://sziamed.com/try?returnTo=%2Fpractice%2Fphrases%2Flesson_medicine_details%23practice-session&utm_source=directory) and choose **Continue as guest**. Pick the matching question, check each answer and revisit any you missed. Choose **See your result** at the end. Practice is free and guest progress is not saved.
+
 ## A2 Hungarian video-call recall exercise
 
 Imagine you’re on a call with a friend. Say each line in Hungarian before revealing the answers.
@@ -69,7 +93,7 @@ Imagine you’re on a call with a friend. Say each line in Hungarian before reve
 
 </details>
 
-Hear both lines in the [Hungarian video-call phrases guide](https://sziamed.com/blog/hungarian-video-call-phrases). For the full dialogue and practice, choose **Open lesson** in [I’m calling you](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa2%2Fa2-i-call-you&utm_source=directory). The lesson is free and needs no account.
+Hear both lines in the [Hungarian video-call phrases guide](https://sziamed.com/blog/hungarian-video-call-phrases). Now write just “I can hear you” to one friend, using **hall**. Choose **Open lesson** in [I’m calling you](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa2%2Fa2-i-call-you%23part-5&utm_source=directory). Try box 1 in **From memory**, then choose **Compare**. For the full dialogue, choose **Listening or transcript**. The lesson is free and needs no account.
 
 ## Hungarian train travel recall exercise
 
