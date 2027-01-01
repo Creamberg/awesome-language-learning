@@ -12,7 +12,7 @@ A short list of free materials for studying Hungarian. Where a free resource req
 - [SziaMed — everyday and medical Hungarian](https://sziamed.com/try?utm_source=directory&utm_medium=referral&utm_campaign=hu_resources): Free guest lessons, listening, vocabulary and recall practice for everyday Hungarian and patient conversations. Guest use needs no account; guest progress is not saved. **Disclosure:** one maintainer contributing to this list operates SziaMed. SziaMed describes its patient cases as fictional and its voices as synthetic; its public site says independent Hungarian-language, pronunciation, level and medical review are pending.
 
 - [A1 greetings and introductions](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa1%2Fa1-first-words&utm_source=directory). Choose **Open lesson** to start free guest practice.
-- [Medical Hungarian questions about pain](https://sziamed.com/try?returnTo=%2Flearn%2Flesson_pain_history&utm_source=directory&utm_medium=referral&utm_campaign=hu_resources). Choose **Continue as guest** to start free guest practice.
+- [Medical Hungarian questions about pain](https://sziamed.com/try?returnTo=%2Flearn%2Flesson_pain_history&utm_source=directory&utm_medium=referral&utm_campaign=hu_resources). Choose **Continue as guest** for the example replies, or [test yourself first](#medical-hungarian-recall-exercise).
 
 Listen to the phrases in the [clarification guide](https://sziamed.com/blog/ask-for-clarification-in-hungarian), then say how you would ask someone to repeat themselves or speak more slowly. To recall “Once more, please.” in Hungarian, open [Hello, and your first introduction](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa1%2Fa1-first-words%23part-5&utm_source=directory). Choose **Open lesson**. Start with box 2 of **From memory**. Write an answer in each of the three boxes and choose **Compare** for each one. Select **I’ve practiced this part** to finish.
 
@@ -37,11 +37,23 @@ Read the [greetings and introductions guide](https://sziamed.com/blog/hungarian-
 
 ## Medical Hungarian recall exercise
 
-Imagine a patient has already told you where it hurts. Say these three follow-up questions in Hungarian, then open the model answers.
+### How did it start, and how long does it last?
+
+A fictional patient says **“Fokozatosan kezdődött, tegnap még enyhébb volt.”** Did they tell you how the pain started or how long each episode lasts?
+
+<details>
+<summary>Check the patient’s reply</summary>
+
+“It started gradually. Yesterday it was still milder.” **Fokozatosan** tells you how it began. The length of each episode is still unknown.
+
+</details>
+
+Say these four questions in Hungarian before you open the answers.
 
 1. Did the pain start suddenly or gradually?
 2. What is the pain like?
 3. Does the pain spread anywhere?
+4. How long does each painful episode last?
 
 <details>
 <summary>Show the Hungarian questions</summary>
@@ -49,10 +61,13 @@ Imagine a patient has already told you where it hurts. Say these three follow-up
 1. Hirtelen vagy fokozatosan kezdődött a fájdalom?
 2. Milyen jellegű a fájdalom?
 3. Sugárzik valahová a fájdalom?
+4. Mennyi ideig tart egy-egy fájdalmas időszak?
 
 </details>
 
-To continue with sample patient replies, open [Describe the pain](https://sziamed.com/try?returnTo=%2Flearn%2Flesson_pain_history&utm_source=directory&utm_medium=referral&utm_campaign=hu_resources) and choose **Continue as guest**. The lesson is free and uses fictional examples for language practice.
+Close the answers. Open [eight questions about pain](https://sziamed.com/try?returnTo=%2Fpractice%2Fphrases%2Flesson_pain_history%23practice-session&utm_source=directory) and choose **Continue as guest**. Try saying each question before reading the choices. Notice the difference between **how it began** in question 1 and **how long it lasts** in question 5.
+
+Select an answer and choose **Check answer** each time. If **Revisit mistakes** appears, work through those questions once more. Choose **See your result** to reach **Session complete**. The score shows how many you got right on the first try. Guest practice is free and progress lasts only for this visit.
 
 ### A medicine box or a photo?
 
@@ -76,7 +91,16 @@ The patient has a photo of the box on their phone. **Nincs nálam** means “I d
 
 </details>
 
-Close the answer and say the question again. Open [eight medicine history questions](https://sziamed.com/try?returnTo=%2Fpractice%2Fphrases%2Flesson_medicine_details%23practice-session&utm_source=directory) and choose **Continue as guest**. Pick the matching question, check each answer and revisit any you missed. Choose **See your result** at the end. Practice is free and guest progress is not saved.
+Close the answer and say the question again. Open [eight medicine history questions](https://sziamed.com/try?returnTo=%2Fpractice%2Fphrases%2Flesson_medicine_details%23practice-session&utm_source=directory) and choose **Continue as guest**. Which question asks how many tablets at once, and which asks how many times a day? Try questions 3 and 4 before opening the clue.
+
+<details>
+<summary>Check the two time expressions</summary>
+
+**Egyszerre** means “at one time.” **Naponta hányszor** means “how many times a day?”
+
+</details>
+
+Choose **Check answer** for each question. Revisit any questions you missed and select **See your result**.
 
 ### What can you tell the next colleague?
 
@@ -89,7 +113,18 @@ Close the answer and say the question again. Open [eight medicine history questi
 
 </details>
 
-Now say “I’ll briefly summarise what has happened so far” in Hungarian. Open [eight handover questions](https://sziamed.com/try?returnTo=%2Fpractice%2Fphrases%2Flesson_colleague_handover%23practice-session&utm_source=directory) and choose **Continue as guest**. Find your opening line in the first question, then check each answer and revisit any you missed.
+Now say “I’ll briefly summarise what has happened so far” in Hungarian. Open [eight handover questions](https://sziamed.com/try?returnTo=%2Fpractice%2Fphrases%2Flesson_colleague_handover%23practice-session&utm_source=directory) and choose **Continue as guest**. Find your opening line in question 1. In questions 4 and 5, can you distinguish a pending report from a detail missing from the record?
+
+<details>
+<summary>Check the opening and the two report phrases</summary>
+
+- **Röviden összefoglalom az eddigi eseményeket.** I’ll briefly summarise what has happened so far.
+- **A lelet még nem áll rendelkezésre.** The report is not yet available.
+- **Erről jelenleg nincs adat a dokumentációban.** There is currently no information about this in the record.
+
+</details>
+
+Choose **Check answer** for each question. Revisit any questions you missed and choose **See your result**. Then close the examples and say the opening again from memory.
 
 ## A2 Hungarian video-call recall exercise
 
