@@ -143,6 +143,31 @@ Imagine you’re on a call with a friend. Say each line in Hungarian before reve
 
 Hear both lines in the [Hungarian video-call phrases guide](https://sziamed.com/blog/hungarian-video-call-phrases). Choose **Open lesson** in [I’m calling you](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa2%2Fa2-i-call-you%23part-5&utm_source=directory). In box 1 of **From memory**, write just “I can hear you” to one friend using **hall**. Try the other three prompts too. Choose **Compare** for each of the four answers, then **I’ve practiced this part**. For the dialogue, choose **Listening or transcript**.
 
+## A1 Hungarian directions to the station
+
+You ask a passer-by for directions. Your friend is about to turn left. Read the reply once, then cover it. Should you stop your friend? What’s beside the station?
+
+> Menjen egyenesen, aztán forduljon jobbra. Az állomás a bolt mellett van.
+
+<details>
+<summary>Check the turn and the landmark</summary>
+
+Yes. Go straight ahead, then turn **right**. The station is beside the **shop**. *Jobbra* means to the right. *Balra* means to the left. To check what you heard, ask **Jobbra?**
+
+</details>
+
+Now give the directions yourself, changing just the turn to **left**. Then swap roles and ask where the station is.
+
+<details>
+<summary>Check both lines</summary>
+
+- Menjen egyenesen, aztán forduljon **balra**.
+- Elnézést! **Hol van az állomás?**
+
+</details>
+
+Close both answers. Open [A day in town](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fa1%2Fa1-a-day-in-town%23part-5&utm_source=directory) and choose **Open lesson**. In **From memory**, write “I am going to the shop” in box 1, “to the right” in box 2 and the station question in box 3. Choose **Compare** for each answer, then **I’ve practiced this part**.
+
 ## Hungarian train travel recall exercise
 
 You’re at a Hungarian ticket counter. Say each line before revealing the answers.
