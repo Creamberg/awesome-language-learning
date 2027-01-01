@@ -127,3 +127,38 @@ One museum requires a ticket even when admission is free. Another gallery has a 
 </details>
 
 Choose **Open lesson** in [Tell a story that someone can follow](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fb1%2Fb1-telling-an-experience%23part-5&utm_source=directory&utm_medium=referral&utm_campaign=b1_meeting_dec26). It opens **From memory**, where you can try the third answer. The story is fictional and uses a synthetic voice. The lesson is free and needs no account.
+
+## Would you tear up your festival ticket? A B2 Hungarian exercise
+
+A friend forwards a message saying the festival is cancelled. There’s no source. Read the next message once, then close it. Who says the event is going ahead? Which Hungarian phrase tells you that?
+
+<details>
+<summary>Read the new message</summary>
+
+**A szervező szerint a program folytatódik.**
+
+</details>
+
+<details>
+<summary>Check the source</summary>
+
+**A szervező szerint** means “according to the organiser.” The message reports what the organiser says. It doesn’t tell you whether the sender checked it independently.
+
+</details>
+
+Close both panels and say these three things in Hungarian.
+
+1. According to the organiser
+2. For now
+3. They changed the venue, not the time.
+
+<details>
+<summary>Check the three answers</summary>
+
+1. **A szervező szerint**
+2. **Egyelőre**
+3. **A helyszínt változtatták meg, nem az időpontot.**
+
+</details>
+
+Close the answers and open [Read beyond the headline](https://sziamed.com/try?returnTo=%2Flearn%2Fgeneral%2Fb2%2Fb2-media-and-framing%23part-5&utm_source=directory&utm_medium=referral&utm_campaign=b2_festival_jan01). Choose **Open lesson**. In **From memory**, type each answer and choose **Compare**. The first box asks for the source phrase alone. This fictional exercise uses SziaMed’s free guest lesson. No signup is needed and guest progress is not saved.
